@@ -263,3 +263,5 @@ This project is licensed under the MIT License.
 This project was developed as part of the Bachelor of Technology curriculum to demonstrate the practical implementation of cloud computing, full-stack web development, and secure healthcare application design.
 
 Contributions are welcome through pull requests.
+
+Please open an issue before making large changes.
